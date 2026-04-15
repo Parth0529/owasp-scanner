@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+requests
+beautifulsoup4
+pyOpenSSL
+weasyprint
+pytest
+httpx
+python-multipart
+
